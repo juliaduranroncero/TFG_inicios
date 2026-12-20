@@ -75,3 +75,9 @@ ggplot(comp %>% filter(grupo != "Resto"),
 
 ggsave("results/05_sano_vs_tumor.png", width = 8, height = 6, dpi = 300)
 write_csv(comp %>% arrange(desc(pct_tumores)), "results/05_comparativa.csv")
+
+#Mapas de mutaciones
+library(maftools)
+maf_obj <- read.maf(maf = maf)
+lollipopPlot(maf_obj, gene = "TP53", AACol = "HGVSp_Short", showMutationRate = TRUE)
+lollipopPlot(maf_obj, gene = "NOTCH1", AACol = "HGVSp_Short")
