@@ -1,0 +1,27 @@
+{
+    "id": "E45255C4",
+    "path": "~/TFG/tfg_inicios/scripts/06_lollipop.R",
+    "project_path": "scripts/06_lollipop.R",
+    "type": "r_source",
+    "hash": "1629555745",
+    "contents": "",
+    "dirty": false,
+    "created": 1797789802629.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "65,30",
+        "scrollLine": "52"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1797802760,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797802760717,
+    "read_only": false,
+    "read_only_alternatives": []
+}

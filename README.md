@@ -1,16 +1,16 @@
-# Análisis Bioinformático de Mutaciones Somáticas de Baja Frecuencia (NanoSeq)
+# TFG: mutaciones somáticas de baja frecuencia (NanoSeq)
 
-Repositorio del Trabajo de Fin de Grado (TFG) centrado en el estudio de mutaciones somáticas de baja frecuencia, selección clonal ($dN/dS$), firmas mutacionales y contexto genómico en tejidos humanos y cohortes tumorales de referencia.
+Comparación de epitelio oral sano (Lawson et al., Nature 2025) con tumores de
+cabeza y cuello (TCGA-HNSC): genes, sitios y mapas de mutaciones en la proteína.
 
-## Estructura del proyecto
-* `data/`: Datos de entrada (tablas suplementarias de NanoSeq, archivos MAF de TCGA, anotaciones genómicas BED/GTF). *Nota: los archivos pesados se excluyen del control de versiones mediante `.gitignore`.*
-* `scripts/`: Código en R y Bash organizado secuencialmente para descarga, filtrado, cálculo de $dN/dS$, firmas mutacionales y visualización.
-* `results/`: Figuras generadas, tablas resumen y resultados estadísticos.
+## Scripts
+- `01_cargar_datos.R`: carga de las tablas suplementarias
+- `02_top_genes.R`: genes con más mutaciones no sinónimas
+- `03_anotar_genes.R`: anotación de genes por coordenadas (validada con sangre)
+- `04_tcga_hnsc.R`: descarga de TCGA-HNSC
+- `05_comparar_sano_tumor.R`: dN/dS en sano frente a frecuencia en tumor
+- `06_lollipop_sano_vs_tumor.R`: mapas de mutaciones en TP53 y NOTCH1
 
-## Entorno y dependencias (R / Bioconductor)
-* `dndscv` (`im3sanger/dndscv`)
-* `maftools`
-* `MutationalPatterns`
-* `GenomicRanges`
-* `rtracklayer`
-* `TCGAbiolinks`
+## Datos
+No se incluyen. Las tablas suplementarias están en el artículo y TCGA se
+descarga con TCGAbiolinks.
