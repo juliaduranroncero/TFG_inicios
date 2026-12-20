@@ -1,8 +1,1 @@
-.Rhistory
-.RData
-.Rproj.user/
-data/*.vcf*
-data/*.bam*
-data/*.maf*
-data/*.bed*
-data/*.gtf*
+data/
